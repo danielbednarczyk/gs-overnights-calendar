@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//2027 Girl Scout Overnights//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:you-2027@gs-overnights
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270712
+SUMMARY:🍀⛺ You and Me: Overnight
+LOCATION:Camp Butternut Springs\, Valparaiso\, IN
+DESCRIPTION:Sat 9:00am – Sun 10:00am\nGCNWI · A girl (K–12) with her
+  favorite female adult\, 1:1\nPrice: Per person (girl or adult): $105 · 
+ From the 2027 Summer Camp Guide\; the sign-up page doesn't show it yet\nS
+ ign-up: Registration closes Jul 3\n\nEvent details: https://claude.ai/art
+ ifact/KS5Kw2vptpiM7tkiMeT6wo#ev-you\nEvent page: https://www.active.com/v
+ alparaiso-in/arts-and-crafts/camp/you-and-me-overnight-2027
+URL:https://claude.ai/artifact/KS5Kw2vptpiM7tkiMeT6wo#ev-you
+END:VEVENT
+END:VCALENDAR

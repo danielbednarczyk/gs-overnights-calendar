@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//2027 Girl Scout Overnights//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sismore-2027@gs-overnights
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270719
+SUMMARY:🍀⛺ Explore S'more! Mini Family Camp
+LOCATION:Robinson\, IL
+DESCRIPTION:Fri 5:00pm – Sun 9:00am (2 nights)\nGSofSI · Girl Scouts (
+ all levels) and their families. Adults must be registered volunteers with
+  a background check\nPrice: $50 per person · Includes meals\, cabin lodg
+ ing and all activities\nSign-up: Register by the published deadline\n\nEv
+ ent details: https://claude.ai/artifact/KS5Kw2vptpiM7tkiMeT6wo#ev-sismore
+ \nRegister: https://mygs.girlscouts.org/event-detail?id=416-OC-544-202707
+ 16-DR1\nEvent page: https://www.gsofsi.org/en/sf-events-repository/2027/e
+ xplore-s--39-more--mini-family-camp--robinson---7-16-27---7-18-.html
+URL:https://claude.ai/artifact/KS5Kw2vptpiM7tkiMeT6wo#ev-sismore
+END:VEVENT
+END:VCALENDAR

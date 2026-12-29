@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//2027 Girl Scout Overnights//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:emsvc-2027@gs-overnights
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270328
+SUMMARY:🍀⛺ Spring Into Service overnight (St. Louis)
+LOCATION:Your pick: Camp Tuckaho (Troy\, MO)\, Camp Cedarledge (Pevely\, 
+ MO) or Camp Fiddlecreek (Hillsboro\, MO)
+DESCRIPTION:Fri 12:00pm – Sat 8:00pm (Friday overnight)\, or Saturday o
+ nly 9am–3pm\nGSEM · Daisy–Ambassador troops and their families. Over
+ night adults need a GSEM background check\; a troop-camp-certified adult 
+ is preferred\nPrice: Girl Scout: $5 · Adult: $5 · Same price at all thr
+ ee camps\, in or out of council\nSign-up: Register by Mar 5\, 2027\, as a
+  group with every attendee's name. Written cancellations by the registrat
+ ion deadline get a refund\n\nEvent details: https://claude.ai/artifact/KS
+ 5Kw2vptpiM7tkiMeT6wo#ev-emsvc\nRegister\, Tuckaho: https://mygs.girlscout
+ s.org/event-detail?id=548-03262027-27CAMPT-OTHR-ON-CEH\nRegister\, Cedarl
+ edge: https://mygs.girlscouts.org/event-detail?id=548-03262027-27CAMPC-OT
+ HR-ON-CEH\nRegister\, Fiddlecreek: https://mygs.girlscouts.org/event-deta
+ il?id=548-03262027-27CAMPF-OTHR-ON-CEH\nEvent page: https://www.girlscout
+ sem.org/content/girlscoutsem-redesign/us/en/sf-events-repository/2027/spr
+ ing-into-service-tuckaho-overnight-march-26-28--2027.html
+URL:https://claude.ai/artifact/KS5Kw2vptpiM7tkiMeT6wo#ev-emsvc
+END:VEVENT
+END:VCALENDAR

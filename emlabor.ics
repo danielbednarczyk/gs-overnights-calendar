@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//2027 Girl Scout Overnights//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:emlabor-2027@gs-overnights
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270907
+SUMMARY:🍀⛺ Labor Day Family Retreat (St. Louis)
+LOCATION:Your pick: Camp Tuckaho (Troy\, MO) or Camp Cedarledge (Pevely\,
+  MO)
+DESCRIPTION:Sat 10:00am – Mon 10:00am (up to 2 nights)\, or Sunday only
+ \nGSEM · Whole families\, siblings and grandparents too. At least one re
+ gistered Girl Scout per family\; all adults need a GSEM background check\
+ nPrice: Same prices at Tuckaho and Cedarledge · Weekend (2 nights)\, age
+ s 5–65: $40 per person (girl\, adult or family guest) · Weekend\, 65+:
+  $20 · Saturday day only: $25 per person ($12 for 65+) · Age 4 and unde
+ r: no price listed · Optional add-on: Tuckaho zipline $15 per person (Su
+ nday\, Brownies and up) · Optional add-on: Cedarledge horseback trail ri
+ de $15 per person (age 9 and up)\nSign-up: Register girls as Girl Member\
+ , adults as Adult Member\, non-members as Family Guest\n\nEvent details: 
+ https://claude.ai/artifact/KS5Kw2vptpiM7tkiMeT6wo#ev-emlabor\nRegister\, 
+ Tuckaho weekend: https://mygs.girlscouts.org/event-detail?id=548-09042027
+ -27CAMPT-TC-CRW\nRegister\, Cedarledge weekend: https://mygs.girlscouts.o
+ rg/event-detail?id=548-09042027-27CAMPC-TC-CRW\nRegister\, Tuckaho ziplin
+ e add-on: https://mygs.girlscouts.org/event-detail?id=548-09042027-27CAMP
+ T-TC-HA-CLMBZP-CRW\nRegister\, Cedarledge trail ride add-on: https://mygs
+ .girlscouts.org/event-detail?id=548-09042027-27CAMPC-TC-HTR-CRW\nEvent pa
+ ge: https://www.girlscoutsem.org/content/girlscoutsem-redesign/us/en/sf-e
+ vents-repository/2027/labor-day-family-retreat-at-tuckaho--september-4-6-
+ -2027.html
+URL:https://claude.ai/artifact/KS5Kw2vptpiM7tkiMeT6wo#ev-emlabor
+END:VEVENT
+END:VCALENDAR

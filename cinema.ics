@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//2027 Girl Scout Overnights//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cinema-2027@gs-overnights
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270516
+SUMMARY:🍀⛺ Cinema Under the Stars + troop campsite
+LOCATION:Camp Tapawingo\, Metamora\, IL
+DESCRIPTION:Fri 6:00pm – 10:00pm\, optional troop campsite overnight\nG
+ SCI · All levels with adults\nPrice: Girl Scout: $15 · Non-member girl:
+  $18 · Adult: $5 · Troop campsite fee: not listed\nSign-up: Register by
+  May 9. Request a troop campsite by Apr 9\n\nEvent details: https://claud
+ e.ai/artifact/KS5Kw2vptpiM7tkiMeT6wo#ev-cinema\nRegister: https://mygs.gi
+ rlscouts.org/event-detail?id=402-05142027-SAP\nEvent page: https://www.ge
+ tyourgirlpower.org/content/getyourgirlpower-redesign/us/en/sf-events-repo
+ sitory/2027/cinema-under-the-stars----may-14--2027--camp-tapawingo.html
+URL:https://claude.ai/artifact/KS5Kw2vptpiM7tkiMeT6wo#ev-cinema
+END:VEVENT
+END:VCALENDAR

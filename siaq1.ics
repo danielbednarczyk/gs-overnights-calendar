@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//2027 Girl Scout Overnights//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:siaq1-2027@gs-overnights
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270110
+SUMMARY:🍀⛺ Aquatic Cove Dreamland Overnight (St. Louis Aquarium)
+LOCATION:St. Louis Aquarium at Union Station\, St. Louis\, MO
+DESCRIPTION:Fri 5:45pm – Sat 8:30am\nGSofSI · Brownies and up\, age 8 
+ or older by the event\, with their adults\nPrice: Girl Scout: $60 · Adul
+ t: $65\nSign-up: Waivers due Dec 21\, 2026. Adults need a background chec
+ k\, Illinois mandated-reporter training and CPR\n\nEvent details: https:/
+ /claude.ai/artifact/KS5Kw2vptpiM7tkiMeT6wo#ev-siaq1\nRegister: https://my
+ gs.girlscouts.org/event-detail?id=416-PG-OOC-20270108-DS1\nEvent page: ht
+ tps://www.gsofsi.org/en/sf-events-repository/2027/aquatic-cove-dreamland-
+ overnight-1-8-b-a.html
+URL:https://claude.ai/artifact/KS5Kw2vptpiM7tkiMeT6wo#ev-siaq1
+END:VEVENT
+END:VCALENDAR

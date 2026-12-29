@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//2027 Girl Scout Overnights//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kal-2027@gs-overnights
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270712
+SUMMARY:🍀⛺ Kalahari Troop & Family Road Trip
+LOCATION:Kalahari Resorts\, Wisconsin Dells\, WI
+DESCRIPTION:Fri Jul 9 – Sun Jul 11 (1- or 2-night options)\nGCNWI · Gi
+ rl Scouts with their troop or family. Adults chaperone\nPrice: 1 night\, 
+ room for 4: $450 · 1 night\, room for 6: $550 · 1 night\, 2-bedroom sui
+ te for 8: $900 · 1 night\, 3-bedroom suite for 12: $1\,300 · 2 nights: 
+ double each price ($900 / $1\,100 / $1\,800 / $2\,600)\nSign-up: Register
+  by Jun 9. Payment plan offered\n\nEvent details: https://claude.ai/artif
+ act/KS5Kw2vptpiM7tkiMeT6wo#ev-kal\nEvent page: https://www.active.com/wis
+ consin-dells-wi/travel/camp/kalahari-troop-and-family-road-trip-2027
+URL:https://claude.ai/artifact/KS5Kw2vptpiM7tkiMeT6wo#ev-kal
+END:VEVENT
+END:VCALENDAR

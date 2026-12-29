@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//2027 Girl Scout Overnights//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:try-2027@gs-overnights
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270502
+SUMMARY:🍀⛺ Try It Out!
+LOCATION:Camp Tapawingo\, Metamora\, IL
+DESCRIPTION:Fri 6:30pm – Sat 12:00pm\nGSCI · Daisies\, Brownies\, Juni
+ ors. An adult must attend\nPrice: Girl Scout: $25 · Non-member girl: $28
+  · Adult: $10\nSign-up: Register by Apr 18\n\nEvent details: https://cla
+ ude.ai/artifact/KS5Kw2vptpiM7tkiMeT6wo#ev-try\nRegister: https://mygs.gir
+ lscouts.org/event-detail?id=402-04302027-SES\nEvent page: https://www.get
+ yourgirlpower.org/content/getyourgirlpower-redesign/us/en/sf-events-repos
+ itory/2027/try-it-out---april-30-may-1--2027--camp-tapawingo.html
+URL:https://claude.ai/artifact/KS5Kw2vptpiM7tkiMeT6wo#ev-try
+END:VEVENT
+END:VCALENDAR

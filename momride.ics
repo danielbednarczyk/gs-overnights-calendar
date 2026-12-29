@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//2027 Girl Scout Overnights//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:momride-2027@gs-overnights
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:🍀⛺ Mom & Me Trail Ride
+LOCATION:Camp Tapawingo\, Metamora\, IL
+DESCRIPTION:Sat\, pick one: 9:30am–12:00pm or 1:30–4:00pm\nGSCI · Ju
+ niors and up\, each with one adult (any adult family member). Both ride\n
+ Price: Price shown when you register (not listed on the event page)\nSign
+ -up: Pick one session. Pairs with Try It Out! (Apr 30 – May 1\, ends no
+ on): take the 1:30pm ride after it\n\nEvent details: https://claude.ai/ar
+ tifact/KS5Kw2vptpiM7tkiMeT6wo#ev-momride\nRegister\, Session 1 (morning):
+  https://mygs.girlscouts.org/event-detail?id=402-05012027-SES\nRegister\,
+  Session 2 (afternoon): https://mygs.girlscouts.org/event-detail?id=402-0
+ 5012027-SES1\nEvent page: https://www.getyourgirlpower.org/content/getyou
+ rgirlpower-redesign/us/en/sf-events-repository/2027/mom---me-trail-ride--
+ session-1---may-1--2027--camp-tapawingo.html
+URL:https://claude.ai/artifact/KS5Kw2vptpiM7tkiMeT6wo#ev-momride
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//2027 Girl Scout Overnights//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:emtwo-2027@gs-overnights
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270722
+SUMMARY:🍀⛺ Just the Two of Us (St. Louis)
+LOCATION:Camp Tuckaho\, Troy\, MO
+DESCRIPTION:Mon 3:00pm – Wed 1:00pm (2 nights)\nGSEM · Pre-K to 4th gr
+ ade Girl Scouts (Brownies qualify) with a dad\, grandfather\, uncle or ad
+ ult brother\nPrice: $110 per person through Mar 31 · $130 per person sta
+ rting Apr 1 · Same price for the girl and the adult\nSign-up: Registrati
+ on is open now. Adults need a GSEM background check\n\nEvent details: htt
+ ps://claude.ai/artifact/KS5Kw2vptpiM7tkiMeT6wo#ev-emtwo\nRegister: https:
+ //mygs.girlscouts.org/event-detail?id=548-07192027-27CAMPT-ONMIN-18-EAB\n
+ Event page: https://www.girlscoutsem.org/content/girlscoutsem-redesign/us
+ /en/sf-events-repository/2027/just-the-two-of-us--july-19-21--2027.html
+URL:https://claude.ai/artifact/KS5Kw2vptpiM7tkiMeT6wo#ev-emtwo
+END:VEVENT
+END:VCALENDAR

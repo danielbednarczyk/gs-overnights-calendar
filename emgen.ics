@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//2027 Girl Scout Overnights//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:emgen-2027@gs-overnights
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270612
+SUMMARY:🍀⛺ You and Me in Ste. Genevieve
+LOCATION:Ste. Genevieve\, MO
+DESCRIPTION:Thu 10:00am – Fri 2:00pm\nGSEM · Girl Scouts in grades 1
+ –4 this school year (Brownies qualify) with one grown-up\nPrice: Price 
+ shown when you register (not listed on the event page)\nSign-up: Adults m
+ ust be members with an approved GSEM background check\n\nEvent details: h
+ ttps://claude.ai/artifact/KS5Kw2vptpiM7tkiMeT6wo#ev-emgen\nRegister: http
+ s://mygs.girlscouts.org/event-detail?id=548-06102027-27PLFSK-JMB\nEvent p
+ age: https://www.girlscoutsem.org/content/girlscoutsem-redesign/us/en/sf-
+ events-repository/2027/you-and-me-in-ste--genevieve-overnight--june-10-11
+ --2027.html
+URL:https://claude.ai/artifact/KS5Kw2vptpiM7tkiMeT6wo#ev-emgen
+END:VEVENT
+END:VCALENDAR

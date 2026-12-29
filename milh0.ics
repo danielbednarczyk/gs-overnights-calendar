@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//2027 Girl Scout Overnights//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:milh0-2027@gs-overnights
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270405
+SUMMARY:🍀⛺ Fort Gratiot Lighthouse Overnight (Juniors)
+LOCATION:Fort Gratiot Lighthouse\, Port Huron\, MI
+DESCRIPTION:Sat 7:00pm – Sun 9:00am ET\nGSSEM · Juniors (listed as gra
+ des 4–5). Ask whether a girl who just bridged to Junior can come\nPrice
+ : Girl Scout: $60 · Adult: $30 · Includes night snack\, 2 patches\, sle
+ eping in the lightkeeper's house and continental breakfast\nSign-up: Regi
+ ster by Mar 25\, 2027 (10 girl spots open as of Dec 28)\n\nEvent details:
+  https://claude.ai/artifact/KS5Kw2vptpiM7tkiMeT6wo#ev-milh0\nRegister: ht
+ tps://mygs.girlscouts.org/event-detail?id=465-04032027-JH001\nEvent page:
+  https://www.gssem.org/en/sf-events-repository/2027/outdoor-adventure--ov
+ ernight-at-fort-gratiot-lighthouse----junio1.html
+URL:https://claude.ai/artifact/KS5Kw2vptpiM7tkiMeT6wo#ev-milh0
+END:VEVENT
+END:VCALENDAR

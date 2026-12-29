@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//2027 Girl Scout Overnights//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:zip-2027@gs-overnights
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270809
+SUMMARY:🍀⛺ Zip & Swim (pick one night)
+LOCATION:Camp Butternut Springs\, Valparaiso\, IN
+DESCRIPTION:4:00pm – 2:00pm next day\, any one night Jul 31 – Aug 8\n
+ GCNWI · Troops or families. One outdoor-trained adult required\nPrice: P
+ er lodge: $473 (not per person) · Lodges hold 20–36 people\nSign-up: B
+ ooking opens with summer camp registration\, Jan 12 at 6:00am\n\nEvent de
+ tails: https://claude.ai/artifact/KS5Kw2vptpiM7tkiMeT6wo#ev-zip\nSummer c
+ amp page (booking link coming): https://www.girlscoutsgcnwi.org/en/member
+ s/for-girl-scouts/camp-and-outdoors/summer-camp.html
+URL:https://claude.ai/artifact/KS5Kw2vptpiM7tkiMeT6wo#ev-zip
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//2027 Girl Scout Overnights//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mom-2027@gs-overnights
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270510
+SUMMARY:🍀⛺ You and Me: Mother's Day
+LOCATION:Camp Juniper Knoll\, East Troy\, WI
+DESCRIPTION:Fri 6:00pm – Sun 9:00am (2 nights)\nGCNWI · A Girl Scout w
+ ith her mom or another female adult\, 1:1\nPrice: Girl Scout: $100 · Adu
+ lt member: $100 · Sibling: $100 · Non-member (girl or adult): $110 · C
+ overs both nights and 5 meals\nSign-up: Registration closes Apr 30\n\nEve
+ nt details: https://claude.ai/artifact/KS5Kw2vptpiM7tkiMeT6wo#ev-mom\nLod
+ ge option: https://www.active.com/east-troy-wi/arts-and-crafts/camp/you-a
+ nd-me-mother-s-day-lodge-2027\nRustic cabin or tent option: https://www.a
+ ctive.com/east-troy-wi/arts-and-crafts/camp/you-and-me-mother-s-day-rusti
+ c-cabin-or-pitch-tent-2027
+URL:https://claude.ai/artifact/KS5Kw2vptpiM7tkiMeT6wo#ev-mom
+END:VEVENT
+END:VCALENDAR

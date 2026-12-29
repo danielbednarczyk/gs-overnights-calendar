@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//2027 Girl Scout Overnights//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:emshe2-2027@gs-overnights
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270724
+SUMMARY:🍀⛺ She & Me (St. Louis)
+LOCATION:Camp Tuckaho\, Troy\, MO
+DESCRIPTION:Wed 3:00pm – Fri 1:00pm (2 nights). Other session: Jul 7–
+ 9\nGSEM · Pre-K to 4th grade Girl Scouts (Brownies qualify) with a mom\,
+  grandmother\, aunt\, adult sister or mentor\nPrice: $110 per person thro
+ ugh Mar 31 · $130 per person starting Apr 1 · Same price for the girl a
+ nd the adult\nSign-up: Registration is open now. Adults need a GSEM backg
+ round check\n\nEvent details: https://claude.ai/artifact/KS5Kw2vptpiM7tki
+ MeT6wo#ev-emshe2\nRegister: https://mygs.girlscouts.org/event-detail?id=5
+ 48-07212027-27CAMPT-ONMIN-19-EAB\nEvent page: https://www.girlscoutsem.or
+ g/content/girlscoutsem-redesign/us/en/sf-events-repository/2027/she---me-
+ -july-7-9--2027.html
+URL:https://claude.ai/artifact/KS5Kw2vptpiM7tkiMeT6wo#ev-emshe2
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//2027 Girl Scout Overnights//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cabins-2027@gs-overnights
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270419
+SUMMARY:🍀⛺ Out of the Cabins\, Into the Tents (adult training)
+LOCATION:Camp Tapawingo\, Metamora\, IL
+DESCRIPTION:Sat 4:00pm – 8:00pm\, optional overnight to Sun 8:00am\nGSC
+ I · Adults only (5–15). Prerequisite: Basic Outdoor Training\nPrice: T
+ raining: $10 · Optional overnight: +$10\nSign-up: Register by Apr 3\n\nE
+ vent details: https://claude.ai/artifact/KS5Kw2vptpiM7tkiMeT6wo#ev-cabins
+ \nRegister\, Overnight: https://mygs.girlscouts.org/event-detail?id=402-0
+ 4172027-TLB7\nRegister\, Evening only: https://mygs.girlscouts.org/event-
+ detail?id=402-04172027-TLB6\nEvent page: https://www.getyourgirlpower.org
+ /content/getyourgirlpower-redesign/us/en/sf-events-repository/2027/out-of
+ -the-cabins-into-the-tents--overnight---april-17--2027---c.html
+URL:https://claude.ai/artifact/KS5Kw2vptpiM7tkiMeT6wo#ev-cabins
+END:VEVENT
+END:VCALENDAR

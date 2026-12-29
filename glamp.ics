@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//2027 Girl Scout Overnights//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:glamp-2027@gs-overnights
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270802
+SUMMARY:🍀⛺ Glamping for Troops Sleepover
+LOCATION:Camp Kiwanis\, near Mahomet/Champaign\, IL
+DESCRIPTION:Sat 2:00pm – Sun 10:00am\nGSCI · Troops\, all levels (K–
+ 12)\, with their adults\nPrice: Girl Scout: $40 · Adult: $30 · (Non-mem
+ ber girl: $45)\nSign-up: Register by Jul 18 on MyGS\n\nEvent details: htt
+ ps://claude.ai/artifact/KS5Kw2vptpiM7tkiMeT6wo#ev-glamp\nRegister: https:
+ //mygs.girlscouts.org/event-detail?id=402-07312027-MMG\nEvent page: https
+ ://www.getyourgirlpower.org/content/getyourgirlpower-redesign/us/en/sf-ev
+ ents-repository/2027/glamping-for-troops-sleepover---july-31--2027---augu
+ st-1--2027--.html
+URL:https://claude.ai/artifact/KS5Kw2vptpiM7tkiMeT6wo#ev-glamp
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//2027 Girl Scout Overnights//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:space-2027@gs-overnights
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270620
+SUMMARY:🍀⛺ Tapawingo Space Invaders
+LOCATION:Camp Tapawingo\, Metamora\, IL
+DESCRIPTION:Fri 7:00pm – Sat 3:00pm\nGSCI · All levels (K–12) and ad
+ ults\nPrice: Girl Scout: $50 · Adult: $40 · Includes 2 meals and snacks
+ \nSign-up: Register by Jun 6 on MyGS\n\nEvent details: https://claude.ai/
+ artifact/KS5Kw2vptpiM7tkiMeT6wo#ev-space\nRegister: https://mygs.girlscou
+ ts.org/event-detail?id=402-06182027-MMG3\nEvent page: https://www.getyour
+ girlpower.org/content/getyourgirlpower-redesign/us/en/sf-events-repositor
+ y/2027/tapawingo-space-invaders---june-18--19--2027--camp-tapawingo.html
+URL:https://claude.ai/artifact/KS5Kw2vptpiM7tkiMeT6wo#ev-space
+END:VEVENT
+END:VCALENDAR

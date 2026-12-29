@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//2027 Girl Scout Overnights//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:emblitz-2027@gs-overnights
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270405
+SUMMARY:🍀⛺ Troop Camp Blitz (St. Louis)
+LOCATION:A Girl Scouts of Eastern Missouri camp near St. Louis
+DESCRIPTION:Fri Apr 2 – Sun Apr 4 at camp\, plus a required in-town ses
+ sion Wed Mar 24\, 6–9pm\nGSEM · Adults\, alone or bringing Daisies\, B
+ rownies or Juniors\nPrice: Price shown when you register (not listed on t
+ he event page)\nSign-up: Prerequisites: GSEM's online Troop Camping cours
+ e and the Troop Camp Information Packet\n\nEvent details: https://claude.
+ ai/artifact/KS5Kw2vptpiM7tkiMeT6wo#ev-emblitz\nRegister: https://mygs.gir
+ lscouts.org/event-detail?id=548-04022027-27CAMPF-TRAIN-EAB\nEvent page: h
+ ttps://www.girlscoutsem.org/content/girlscoutsem-redesign/us/en/sf-events
+ -repository/2027/troop-camp-blitz--april-2-4--2027.html
+URL:https://claude.ai/artifact/KS5Kw2vptpiM7tkiMeT6wo#ev-emblitz
+END:VEVENT
+END:VCALENDAR

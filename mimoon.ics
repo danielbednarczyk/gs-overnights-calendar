@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//2027 Girl Scout Overnights//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mimoon-2027@gs-overnights
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270927
+SUMMARY:🍀⛺ New Moon Astronomy Overnight Camp
+LOCATION:Camp Playfair\, Lexington\, MI (Lake Huron shore)
+DESCRIPTION:Sat 5:00pm – Sun 10:00am ET\nGSSEM · Pre-K through Juniors
+  with adults (not a drop-off event)\nPrice: Lodge or A-frame overnight: G
+ irl Scout $55\, adult $45 · Tent or hammock tent overnight: Girl Scout $
+ 45\, adult $35 · Evening only (no overnight): Girl Scout $30\, adult $25
+ \nSign-up: Register by Sep 13\, 2027. Pick your lodging option when you r
+ egister\n\nEvent details: https://claude.ai/artifact/KS5Kw2vptpiM7tkiMeT6
+ wo#ev-mimoon\nRegister: https://mygs.girlscouts.org/event-detail?id=465-0
+ 9252027-JH001\nEvent page: https://www.gssem.org/en/sf-events-repository/
+ 2027/outdoor-adventure--new-moon-astronomy-overnight-camp--daisies--b.htm
+ l
+URL:https://claude.ai/artifact/KS5Kw2vptpiM7tkiMeT6wo#ev-mimoon
+END:VEVENT
+END:VCALENDAR

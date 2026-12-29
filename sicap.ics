@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//2027 Girl Scout Overnights//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sicap-2027@gs-overnights
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270509
+SUMMARY:🍀⛺ Day at the Capitol Camp-Out
+LOCATION:Camp Illinek\, Chatham\, IL (near Springfield)
+DESCRIPTION:Fri 5:00pm – Sat 10:00am\nGSofSI · Daisy–Ambassador troo
+ ps attending Central Illinois' Day at the Capitol in May 2027\nPrice: $30
+  per person (girls and adults) · Includes campsite\, dinner\, breakfast 
+ and a patch\nSign-up: Register by Mar 29. Bring your own tent or borrow o
+ ne\n\nEvent details: https://claude.ai/artifact/KS5Kw2vptpiM7tkiMeT6wo#ev
+ -sicap\nRegister: https://mygs.girlscouts.org/event-detail?id=416-PG-OOC-
+ 20270507-CS1\nEvent page: https://www.gsofsi.org/en/sf-events-repository/
+ 2027/day-at-the-capital-overnight-camp-out----5-7-5-8-27---d-a.html
+URL:https://claude.ai/artifact/KS5Kw2vptpiM7tkiMeT6wo#ev-sicap
+END:VEVENT
+END:VCALENDAR

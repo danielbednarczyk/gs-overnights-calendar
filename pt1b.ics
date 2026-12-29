@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//2027 Girl Scout Overnights//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pt1b-2027@gs-overnights
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:🍀⛺ Pony Tails I
+LOCATION:Camp Tapawingo\, Metamora\, IL
+DESCRIPTION:Sat\, pick one: 9:30–10:45am or 11:30am–12:45pm\nGSCI · 
+ Daisy–Ambassador. Girls ride\; adults come along\nPrice: Girl Scout: $3
+ 5 · Non-member girl: $38 · Adults: no charge listed\nSign-up: Pick one 
+ session. Day event: book your own overnight (troop campsite\, cabin or a 
+ hotel in Peoria) the night before or after\n\nEvent details: https://clau
+ de.ai/artifact/KS5Kw2vptpiM7tkiMeT6wo#ev-pt1b\nRegister\, Session 1: http
+ s://mygs.girlscouts.org/event-detail?id=402-04102027-LMS3\nRegister\, Ses
+ sion 2: https://mygs.girlscouts.org/event-detail?id=402-04102027-LMS4\nEv
+ ent page: https://www.getyourgirlpower.org/content/getyourgirlpower-redes
+ ign/us/en/sf-events-repository/2027/pony-tails-i--session-1---april-10--2
+ 027--camp-tapawingo-metamor.html
+URL:https://claude.ai/artifact/KS5Kw2vptpiM7tkiMeT6wo#ev-pt1b
+END:VEVENT
+END:VCALENDAR

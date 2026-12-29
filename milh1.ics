@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//2027 Girl Scout Overnights//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:milh1-2027@gs-overnights
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270524
+SUMMARY:🍀⛺ Fort Gratiot Lighthouse Overnight (Daisies & Brownies)
+LOCATION:Fort Gratiot Lighthouse\, Port Huron\, MI
+DESCRIPTION:Sat 7:00pm – Sun 9:00am ET\nGSSEM · Daisies and Brownies (
+ grades K–3) with adults\nPrice: Girl Scout: $60 · Adult: $30 · Includ
+ es night snack\, 2 patches\, sleeping in the lightkeeper's house and cont
+ inental breakfast\nSign-up: Register by May 13\, 2027\n\nEvent details: h
+ ttps://claude.ai/artifact/KS5Kw2vptpiM7tkiMeT6wo#ev-milh1\nRegister: http
+ s://mygs.girlscouts.org/event-detail?id=465-05222027-MG001\nEvent page: h
+ ttps://www.gssem.org/en/sf-events-repository/2027/outdoor-adventure--over
+ night-at-fort-gratiot-lighthouse----daisi.html
+URL:https://claude.ai/artifact/KS5Kw2vptpiM7tkiMeT6wo#ev-milh1
+END:VEVENT
+END:VCALENDAR

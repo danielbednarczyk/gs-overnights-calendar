@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//2027 Girl Scout Overnights//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:miwin-2027@gs-overnights
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270118
+SUMMARY:🍀⛺ Winter Retreat: Sleds & Skis (Michigan)
+LOCATION:Camp Linden\, Linden\, MI
+DESCRIPTION:Fri 7:00pm – Sun 10:00am ET (2 nights)\nGSHOM · Daisy–Am
+ bassador with their adults. Adults staying overnight must be registered m
+ embers with a background check\; at least 2 adults per troop/group\nPrice
+ : $100 per person (girls and adults\, members or not) · Includes Fri sna
+ ck\, 3 meals Sat\, Sun continental breakfast\, lodging and a fun patch\nS
+ ign-up: Register by Jan 1\, 2027. Cancel at least 2 weeks ahead for a ref
+ und\n\nEvent details: https://claude.ai/artifact/KS5Kw2vptpiM7tkiMeT6wo#e
+ v-miwin\nRegister: https://mygs.girlscouts.org/event-detail?id=456-CLN-OD
+ P-011527\nEvent page: https://www.gshom.org/content/gshom-redesign/us/en/
+ sf-events-repository/2027/winter-retreat--sleds---skis---camp-linden---db
+ jcsa---adult.html
+URL:https://claude.ai/artifact/KS5Kw2vptpiM7tkiMeT6wo#ev-miwin
+END:VEVENT
+END:VCALENDAR

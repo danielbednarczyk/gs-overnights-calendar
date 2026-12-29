@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//2027 Girl Scout Overnights//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:logan-2027@gs-overnights
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270705
+SUMMARY:🍀⛺ Troop and Family Camp @ Camp Logan
+LOCATION:Camp Ella J Logan\, Syracuse\, IN (Eastern time)
+DESCRIPTION:Listing conflicts: Fri Jul 2–Sat Jul 3\, or Sat 10am–Sun 
+ 3pm\nGSNI-M · Pre-K to Ambassador plus adults. Everyone must be a regist
+ ered Girl Scout member\nPrice: 2027 price: not posted yet · 2026 price: 
+ $95 per person (girls and adults)\nSign-up: Adults need a GSNI-M backgrou
+ nd check (2–30 days)\n\nEvent details: https://claude.ai/artifact/KS5Kw
+ 2vptpiM7tkiMeT6wo#ev-logan\nEvent page: https://www.girlscoutsnorthernind
+ iana-michiana.org/content/girlscoutsnorthernindiana-michiana-redesign/us/
+ en/sf-events-repository/2027/troop-and-family-camp---camp-logan.html
+URL:https://claude.ai/artifact/KS5Kw2vptpiM7tkiMeT6wo#ev-logan
+END:VEVENT
+END:VCALENDAR
