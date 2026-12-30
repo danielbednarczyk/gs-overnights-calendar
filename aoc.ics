@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//2027 Girl Scout Overnights//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aoc-2027@gs-overnights
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:🍀⛺ Advanced Outdoor Cooking (adult training)
+LOCATION:Camp Tapawingo\, Metamora\, IL
+DESCRIPTION:Sun 9:00am – 1:00pm\nGSCI · Adults (volunteers). Prerequisit
+ e: Basic Outdoor Training\nPrice: Training: $15\nSign-up: Register on MyGS
+ . Day training: pairs with the Out of the Cabins\, Into the Tents overnigh
+ t the night before (Apr 17)\n\nEvent details: https://claude.ai/artifact/K
+ S5Kw2vptpiM7tkiMeT6wo#ev-aoc\n\nRegister: https://mygs.girlscouts.org/even
+ t-detail?id=402-04182027-TLB8\n\nEvent page: https://www.getyourgirlpower.
+ org/content/getyourgirlpower-redesign/us/en/sf-events-repository/2027/adva
+ nced-outdoor-cooking--aoc----april-18--2027---camp-tapawingo.html
+X-ALT-DESC;FMTTYPE=text/html:<html><body>Sun 9:00am – 1:00pm<br>GSCI · A
+ dults (volunteers). Prerequisite: Basic Outdoor Training<br>Price: Trainin
+ g: $15<br>Sign-up: Register on MyGS. Day training: pairs with the Out of t
+ he Cabins\, Into the Tents overnight the night before (Apr 17)<br><br><a h
+ ref="https://claude.ai/artifact/KS5Kw2vptpiM7tkiMeT6wo#ev-aoc">Event detai
+ ls</a><br><a href="https://mygs.girlscouts.org/event-detail?id=402-0418202
+ 7-TLB8">Register</a><br><a href="https://www.getyourgirlpower.org/content/
+ getyourgirlpower-redesign/us/en/sf-events-repository/2027/advanced-outdoor
+ -cooking--aoc----april-18--2027---camp-tapawingo.html">Event page</a></bod
+ y></html>
+URL:https://claude.ai/artifact/KS5Kw2vptpiM7tkiMeT6wo#ev-aoc
+END:VEVENT
+END:VCALENDAR
